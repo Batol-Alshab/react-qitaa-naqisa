@@ -1,0 +1,180 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-arabic: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, monospace;
+  --font-family: var(--font-arabic);
+  --font-family-code: var(--font-mono), var(--font-arabic), Consolas, monospace;
+  --font-size-page-title: clamp(1.25rem, 1.08rem + 0.6vw, 1.5rem);
+  --font-size-section-title: clamp(1rem, 0.9rem + 0.35vw, 1.125rem);
+  --font-size-card-title: clamp(0.875rem, 0.8rem + 0.2vw, 1rem);
+  --font-size-body: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
+  --font-size-caption: clamp(0.8125rem, 0.78rem + 0.1vw, 0.875rem);
+  --font-size-small: clamp(0.75rem, 0.72rem + 0.08vw, 0.8125rem);
+  --font-size-micro: clamp(0.6875rem, 0.66rem + 0.06vw, 0.75rem);
+  --font-size-value: clamp(1.5rem, 1.32rem + 0.6vw, 1.75rem);
+  --font-size-navigation-title: clamp(1rem, 0.8rem + 0.5vw, 1.25rem);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --technical-hover-shadow: 0 0 0 1px rgba(2, 139, 153, .2), 0 0 16px rgba(2, 139, 153, .14);
+}
+
+/* =========================
+   Global Styles
+========================= */
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface-900 text-content-primary font-arabic text-body-sm;
+
+  margin: 0;
+  font-family: var(--font-family);
+  min-width: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1 {
+  @apply text-section-title-lg font-bold;
+}
+
+h2 {
+  @apply text-section-title font-semibold;
+}
+
+h3 {
+  @apply text-card-title font-semibold;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #f2b632;
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  button:not(:disabled):hover,
+  [role="button"]:not([aria-disabled="true"]):hover,
+  [role="radio"]:hover,
+  [role="checkbox"]:hover,
+  .card:hover,
+  article[class*="card"]:hover {
+    box-shadow: var(--technical-hover-shadow);
+  }
+
+  a[href]:hover {
+    text-shadow: 0 0 12px rgba(91, 180, 189, .3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================
+   Reusable Components
+========================= */
+
+@layer components {
+  .container-site {
+    @apply w-full px-5 mx-auto max-w-site md:px-8;
+  }
+
+  .section-title {
+    @apply text-section-title font-semibold md:text-section-title-lg text-content-primary;
+  }
+
+  .section-description {
+    @apply text-body-sm leading-8 md:text-body text-content-secondary;
+  }
+
+  .card {
+    @apply border bg-surface-800 border-border rounded-card;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-5 py-3 font-medium text-white transition-all duration-200 bg-brand-500 rounded-button hover:bg-brand-600;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-5 py-3 transition-all duration-200 border border-border-strong text-content-primary rounded-button hover:border-brand-500 hover:text-brand-300;
+  }
+}
+
+.landing-page {
+  font-size: var(--landing-font-body-sm);
+  --landing-font-meta: 0.6875rem;
+  --landing-font-caption: 0.75rem;
+  --landing-font-body-sm: 0.8125rem;
+  --landing-font-body: 0.9375rem;
+  --landing-font-card-title: 1rem;
+  --landing-font-card-title-lg: 1.125rem;
+  --landing-font-section-title: 1.25rem;
+  --landing-font-section-title-lg: 1.5rem;
+  --landing-font-hero-title-mobile: clamp(1.625rem, 6.85vw, 1.875rem);
+  --landing-font-hero-title: clamp(2rem, 2.66vw, 3rem);
+  --landing-font-hero-tagline-mobile: 1.125rem;
+  --landing-font-hero-tagline: clamp(1rem, 1.62vw, 1.5rem);
+}
+
+@media (min-width: 768px) {
+  .landing-page {
+    --landing-font-meta: 0.75rem;
+    --landing-font-caption: 0.8125rem;
+    --landing-font-body-sm: 0.9375rem;
+    --landing-font-body: 1rem;
+    --landing-font-card-title: 1rem;
+    --landing-font-card-title-lg: 1.25rem;
+    --landing-font-section-title: 1.5rem;
+    --landing-font-section-title-lg: 2rem;
+  }
+}

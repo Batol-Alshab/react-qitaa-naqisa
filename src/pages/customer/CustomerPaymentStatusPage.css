@@ -1,0 +1,240 @@
+.payment-status-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+}
+
+.payment-status-main {
+  width: min(100% - 32px, 900px);
+  margin: 0 auto;
+  padding: 24px 0 70px;
+}
+
+.payment-status-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  color: #67b9bf !important;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-card {
+  display: flex;
+  width: min(100%, 620px);
+  min-height: 390px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border: 1px solid #384143;
+  border-radius: 4px;
+  background: #1c2224;
+  padding: 28px;
+  text-align: center;
+}
+
+.payment-status-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  margin-bottom: 12px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: #111617;
+  color: #d8b14d;
+}
+
+.payment-status-card.is-success .payment-status-icon {
+  color: #54bfa3;
+}
+
+.payment-status-card.is-failed .payment-status-icon {
+  color: #db7769;
+}
+
+.payment-status-label {
+  color: #dab84c;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-card.is-success .payment-status-label {
+  color: #63c6a9;
+}
+
+.payment-status-card.is-failed .payment-status-label {
+  color: #e28b7a;
+}
+
+.payment-status-card h1 {
+  margin: 9px 0 6px;
+  font-size: var(--font-size-page-title);
+  font-weight: var(--font-weight-semibold);
+}
+
+.payment-status-card > p {
+  max-width: 440px;
+  margin: 0;
+  color: #9aa4a6;
+  font-size: var(--font-size-small);
+  line-height: 1.8;
+}
+
+.payment-status-details {
+  display: flex;
+  width: min(100%, 430px);
+  flex-direction: column;
+  gap: 9px;
+  margin: 18px 0 0;
+  border-top: 1px solid #343c3e;
+  padding: 13px 0 0;
+}
+
+.payment-status-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: right;
+}
+
+.payment-status-details dt,
+.payment-status-details dd {
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #9da7a9;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-details dd {
+  color: #e0e5e5;
+}
+
+.payment-status-qr,
+.payment-status-items {
+  width: min(100%, 430px);
+  margin-top: 12px;
+  border: 1px solid #343c3e;
+  border-radius: 7px;
+  background: #151a1b;
+  padding: 10px;
+  text-align: right;
+}
+
+.payment-status-qr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #aab4b6;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-qr img {
+  width: 58px;
+  height: 58px;
+  border-radius: 4px;
+  background: white;
+  object-fit: contain;
+}
+
+.payment-status-items > span {
+  color: #aab4b6;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-items ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.payment-status-items li {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 9px;
+  color: #e0e5e5;
+  font-size: var(--font-size-small);
+}
+
+.payment-status-items li img {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border: 1px solid #3a4749;
+  border-radius: 6px;
+  background: #0e1314;
+  object-fit: cover;
+}
+
+.payment-status-items li span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.payment-status-items li small {
+  color: #879294;
+}
+
+.payment-status-card .payment-status-disclaimer {
+  margin-top: 12px;
+  color: #d6b457;
+  font-size: var(--font-size-micro);
+}
+
+.payment-status-actions {
+  display: flex;
+  width: min(100%, 430px);
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.payment-status-actions a,
+.payment-status-actions button {
+  display: inline-flex;
+  min-height: 36px;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  background: #0796a0;
+  color: #071314 !important;
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-semibold);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.payment-status-actions .payment-status-secondary {
+  border-color: #3a4446;
+  background: #111617;
+  color: #d8dddd !important;
+}
+
+@media (max-width: 600px) {
+  .payment-status-main {
+    padding-top: 16px;
+  }
+
+  .payment-status-card {
+    min-height: 350px;
+    padding: 20px 14px;
+  }
+
+  .payment-status-card h1 {
+    font-size: var(--font-size-page-title);
+  }
+
+  .payment-status-actions {
+    flex-direction: column;
+  }
+}

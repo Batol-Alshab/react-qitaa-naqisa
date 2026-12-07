@@ -1,0 +1,463 @@
+.workshop-plans-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.workshop-plans-main {
+  width: min(100% - 76px, 1180px);
+  margin: 0 auto;
+  padding: 22px 0 42px;
+}
+
+.workshop-plans-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.workshop-plans-eyebrow {
+  color: #59b6bd;
+  font-size: 10px;
+}
+
+.workshop-plans-heading h1 {
+  margin: 4px 0 0;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.workshop-plans-heading p {
+  margin: 5px 0 0;
+  color: #929c9e;
+  font-size: 11px;
+}
+
+.workshop-plans-approved {
+  display: inline-flex;
+  min-height: 25px;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #176f70;
+  border-radius: 2px;
+  background: #122323;
+  padding: 0 9px;
+  color: #5dbcb4;
+  font-size: 10px;
+}
+
+.workshop-plans-approved i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.workshop-plan-request-banner {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 17px;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 11px 14px;
+}
+
+.workshop-plan-request-banner.is-pending {
+  border-color: #80621f;
+  background: #201d16;
+}
+
+.workshop-plan-request-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #3c5558;
+  border-radius: 3px;
+  color: #59b6bd;
+}
+
+.workshop-plan-request-banner.is-pending .workshop-plan-request-icon {
+  border-color: #80621f;
+  color: #e0b743;
+}
+
+.workshop-plan-request-banner > div {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+}
+
+.workshop-plan-request-banner strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workshop-plan-request-banner p {
+  margin: 0;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-plan-request-status {
+  color: #e4b83e;
+  font-size: 10px;
+}
+
+.workshop-plan-request-banner button {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #783e35;
+  border-radius: 2px;
+  background: #291a18;
+  padding: 0 8px;
+  color: #df796a;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.workshop-plan-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 14px;
+}
+
+.workshop-plan-card.is-featured {
+  border-color: #92701f;
+}
+
+.workshop-plan-card > header {
+  display: flex;
+  min-height: 29px;
+  align-items: center;
+  gap: 7px;
+}
+
+.workshop-plan-card-icon {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #31565a;
+  border-radius: 2px;
+  color: #55b3bb;
+}
+
+.workshop-plan-card.is-gold .workshop-plan-card-icon {
+  border-color: #80621f;
+  color: #e0b743;
+}
+
+.workshop-plan-card h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workshop-plan-card-badge {
+  border: 1px solid #3b4446;
+  border-radius: 2px;
+  padding: 3px 5px;
+  color: #a6b0b2;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.workshop-plan-card-badge.is-pending {
+  border-color: #92701f;
+  background: #2b2414;
+  color: #e2b83f;
+}
+
+.workshop-plan-card-price {
+  display: flex;
+  min-height: 43px;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 11px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 8px 10px;
+}
+
+.workshop-plan-card-price strong {
+  color: #e0b743;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.workshop-plan-card-price span {
+  color: #8e999b;
+  font-size: 10px;
+}
+
+.workshop-plan-card ul {
+  display: grid;
+  flex: 1;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workshop-plan-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  color: #aeb7b8;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.workshop-plan-card li svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #55b3bb;
+}
+
+.workshop-plan-card.is-gold li svg {
+  color: #e0b743;
+}
+
+.workshop-plan-card > button {
+  min-height: 30px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  color: #d6dddd;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-plan-card > button:hover:not(:disabled) {
+  border-color: #078e98;
+}
+
+.workshop-plan-card.is-featured > button {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314;
+}
+
+.workshop-plan-card > button.is-pending {
+  border-color: #92701f;
+  background: #2b2414;
+  color: #e2b83f;
+}
+
+.workshop-plan-card > button:disabled {
+  cursor: not-allowed;
+  opacity: .58;
+}
+
+.workshop-plans-price-note {
+  margin: 10px 0 0;
+  color: #879294;
+  font-size: 10px;
+}
+
+.workshop-plans-empty {
+  display: flex;
+  min-height: 270px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 22px;
+  text-align: center;
+}
+
+.workshop-plans-empty-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border: 1px solid #3a4345;
+  border-radius: 3px;
+  color: #929c9e;
+}
+
+.workshop-plans-empty h2 {
+  margin: 14px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.workshop-plans-empty p {
+  max-width: 500px;
+  margin: 7px 0 14px;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.workshop-plans-empty > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+}
+
+.workshop-plans-empty a {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  padding: 0 10px;
+  color: #d6dddd !important;
+  font-size: 10px;
+}
+
+.workshop-plans-empty a.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+}
+
+.workshop-plan-steps {
+  margin-top: 17px;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #101415;
+  padding: 13px;
+}
+
+.workshop-plan-steps h2 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workshop-plan-steps > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.workshop-plan-steps article {
+  display: flex;
+  min-height: 58px;
+  align-items: flex-start;
+  gap: 9px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #1c2224;
+  padding: 10px;
+}
+
+.workshop-plan-steps article > span {
+  color: #58b4bc;
+  font-size: 10px;
+}
+
+.workshop-plan-steps article:nth-child(2) > span {
+  color: #e0b743;
+}
+
+.workshop-plan-steps strong {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.workshop-plan-steps p {
+  margin: 4px 0 0;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.workshop-plans-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  color: #59b6bd !important;
+  font-size: 10px;
+}
+
+.workshop-plans-preview-note {
+  color: #879294;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .workshop-plans-main {
+    width: calc(100% - 26px);
+    padding: 15px 0 82px;
+  }
+
+  .workshop-plans-heading {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .workshop-plans-heading h1 {
+    font-size: 16px;
+  }
+
+  .workshop-plans-heading p {
+    max-width: 245px;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .workshop-plan-request-banner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .workshop-plan-request-banner > div {
+    min-width: 0;
+  }
+
+  .workshop-plan-request-banner button {
+    margin-right: 44px;
+  }
+
+  .workshop-plans-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .workshop-plan-card {
+    padding: 12px;
+  }
+
+  .workshop-plan-card ul {
+    gap: 6px;
+  }
+
+  .workshop-plan-steps > div {
+    grid-template-columns: 1fr;
+  }
+}

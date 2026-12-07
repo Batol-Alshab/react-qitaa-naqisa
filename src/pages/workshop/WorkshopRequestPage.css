@@ -1,0 +1,189 @@
+.workshop-request-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.workshop-request-main {
+  width: min(100% - 48px, 960px);
+  margin: 0 auto;
+  padding: 22px 0 48px;
+}
+
+.workshop-request-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 15px;
+  color: #5bb9c0 !important;
+  font-size: 10px;
+}
+
+.workshop-request-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 13px;
+}
+
+.workshop-request-heading > span {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #3c5558;
+  border-radius: 3px;
+  color: #5bb9c0;
+}
+
+.workshop-request-heading h1 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.workshop-request-heading p {
+  margin: 4px 0 0;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-request-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 16px;
+}
+
+.workshop-request-form label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  color: #a7b0b2;
+  font-size: 10px;
+}
+
+.workshop-request-form label b {
+  color: #d67565;
+  font-weight: 400;
+}
+
+.workshop-request-form input,
+.workshop-request-form textarea {
+  width: 100%;
+  min-height: 35px;
+  border: 1px solid #353e40;
+  border-radius: 2px;
+  outline: 0;
+  background: #101516;
+  padding: 8px;
+  color: #e0e5e5;
+  font-family: inherit;
+  font-size: 10px;
+  resize: vertical;
+}
+
+.workshop-request-form input:focus,
+.workshop-request-form textarea:focus {
+  border-color: #078e98;
+}
+
+.workshop-request-form input::placeholder,
+.workshop-request-form textarea::placeholder {
+  color: #6f7a7c;
+}
+
+.workshop-request-wide {
+  grid-column: 1 / -1;
+}
+
+.workshop-request-actions {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.workshop-request-actions button,
+.workshop-request-actions a {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #3e484a;
+  border-radius: 2px;
+  background: #111617;
+  padding: 0 11px;
+  color: #d4dada !important;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-request-actions button.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+  font-weight: 600;
+}
+
+.workshop-request-actions button:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+.workshop-request-demo-note {
+  grid-column: 1 / -1;
+  margin: -2px 0 0;
+  color: #879294;
+  font-size: 10px;
+}
+
+.workshop-request-add-another {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  color: #59b6bd !important;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .workshop-request-main {
+    width: min(100% - 26px, 540px);
+    padding: 15px 0 88px;
+  }
+
+  .workshop-request-heading h1 {
+    font-size: 15px;
+  }
+
+  .workshop-request-heading p {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .workshop-request-form {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .workshop-request-wide,
+  .workshop-request-actions,
+  .workshop-request-demo-note {
+    grid-column: auto;
+  }
+
+  .workshop-request-actions button,
+  .workshop-request-actions a {
+    flex: 1;
+  }
+}

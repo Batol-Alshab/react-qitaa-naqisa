@@ -1,0 +1,672 @@
+.workshop-orders-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.workshop-orders-main {
+  width: min(100% - 76px, 1280px);
+  margin: 0 auto;
+  padding: 18px 0 42px;
+}
+
+.workshop-orders-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 15px;
+  color: #858f91;
+  font-size: 10px;
+}
+
+.workshop-orders-breadcrumb i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #d7ad3b;
+}
+
+.workshop-orders-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 14px;
+}
+
+.workshop-orders-page-heading > div {
+  display: grid;
+  gap: 4px;
+}
+
+.workshop-orders-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #59b6bd;
+  font-size: 10px;
+}
+
+.workshop-orders-page-heading h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.workshop-orders-page-heading p {
+  margin: 0;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-page-heading > a,
+.workshop-orders-empty > a {
+  display: inline-flex;
+  min-height: 33px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  background: #0796a0;
+  padding: 0 11px;
+  color: #071314 !important;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.workshop-orders-tabs {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.workshop-orders-tabs button {
+  display: inline-flex;
+  min-height: 29px;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #343c3e;
+  border-radius: 2px;
+  background: #1b2022;
+  padding: 0 9px;
+  color: #a6afb1;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-orders-tabs button b {
+  color: #929c9e;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-orders-tabs button.is-current {
+  border-color: #087e88;
+  background: #142527;
+  color: #64bdc4;
+}
+
+.workshop-orders-tabs button.is-current b {
+  color: #64bdc4;
+}
+
+.workshop-orders-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, .82fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.workshop-orders-list,
+.workshop-orders-detail {
+  min-width: 0;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 11px;
+}
+
+.workshop-orders-list > header,
+.workshop-orders-detail-section > header {
+  display: flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 7px;
+}
+
+.workshop-orders-list > header h2,
+.workshop-orders-detail-section > header h3 {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.workshop-orders-list > header > span,
+.workshop-orders-detail-section > header > span {
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-card {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 6px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #151a1b;
+  padding: 9px;
+  color: #d9dfdf;
+  font-family: inherit;
+  text-align: right;
+  cursor: pointer;
+}
+
+.workshop-orders-card:hover,
+.workshop-orders-card.is-selected {
+  border-color: #078e98;
+  background: #172426;
+}
+
+.workshop-orders-card-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #343c3e;
+  color: #63b8bf;
+}
+
+.workshop-orders-card-content {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 6px;
+}
+
+.workshop-orders-card-top,
+.workshop-orders-card-meta,
+.workshop-orders-card-bottom {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+
+.workshop-orders-card-top > strong {
+  overflow: hidden;
+  color: #e4e9e9;
+  font-size: 11px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-orders-status {
+  display: inline-flex;
+  min-height: 20px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #705722;
+  border-radius: 2px;
+  background: #221d14;
+  padding: 0 6px;
+  color: #dfb942;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.workshop-orders-status i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.workshop-orders-status.is-active {
+  border-color: #176f70;
+  background: #122323;
+  color: #5dbcb4;
+}
+
+.workshop-orders-status.is-complete {
+  border-color: #27644c;
+  background: #15241d;
+  color: #77c49e;
+}
+
+.workshop-orders-card-meta,
+.workshop-orders-card-bottom {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-card-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.workshop-orders-card-meta > span:first-child {
+  color: #61b7be;
+  font-family: var(--font-mono), monospace;
+}
+
+.workshop-orders-card-bottom {
+  justify-content: space-between;
+  border-top: 1px solid #293032;
+  padding-top: 6px;
+}
+
+.workshop-orders-card-bottom i {
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  margin: 0 3px;
+  border-radius: 50%;
+  background: #596466;
+}
+
+.workshop-orders-detail {
+  display: grid;
+  gap: 10px;
+}
+
+.workshop-orders-detail-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.workshop-orders-detail-heading > div {
+  display: grid;
+  gap: 5px;
+}
+
+.workshop-orders-detail-heading h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.workshop-orders-detail-id {
+  display: flex;
+  justify-content: space-between;
+  gap: 9px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 8px;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-detail-id > span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.workshop-orders-detail-id > span:first-child {
+  color: #61b7be;
+  font-family: var(--font-mono), monospace;
+}
+
+.workshop-orders-detail-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.workshop-orders-detail-metrics > div {
+  display: grid;
+  gap: 5px;
+  border: 1px solid #30383a;
+  background: #151a1b;
+  padding: 7px;
+}
+
+.workshop-orders-detail-metrics small {
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-detail-metrics strong {
+  color: #e2e8e8;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.workshop-orders-detail-section {
+  min-width: 0;
+  border: 1px solid #30383a;
+  background: #171c1e;
+  padding: 9px;
+}
+
+.workshop-orders-detail-section > header > span {
+  color: #61b7be;
+  font-family: var(--font-mono), monospace;
+}
+
+.workshop-orders-item-list {
+  display: grid;
+  gap: 5px;
+}
+
+.workshop-orders-item-list > article {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 7px;
+  border-bottom: 1px solid #293032;
+  padding: 5px 0;
+}
+
+.workshop-orders-item-list > article:last-child {
+  border-bottom: 0;
+}
+
+.workshop-orders-item-list > article > span {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #343c3e;
+  color: #63b8bf;
+}
+
+.workshop-orders-item-list > article > div {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 3px;
+}
+
+.workshop-orders-item-list small {
+  color: #61b7be;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-orders-item-list strong {
+  overflow: hidden;
+  color: #dfe5e5;
+  font-size: 10px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-orders-item-list em {
+  overflow: hidden;
+  color: #929c9e;
+  font-size: 10px;
+  font-style: normal;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-orders-item-list b {
+  color: #d8b348;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-orders-detail-empty,
+.workshop-orders-filter-empty {
+  margin: 0;
+  padding: 17px 8px;
+  color: #929c9e;
+  font-size: 10px;
+  text-align: center;
+}
+
+.workshop-orders-price {
+  display: grid;
+  gap: 5px;
+}
+
+.workshop-orders-price > span,
+.workshop-orders-price > small {
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-orders-price > strong {
+  color: #dfb942;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workshop-orders-timeline {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workshop-orders-timeline li {
+  position: relative;
+  display: flex;
+  min-height: 34px;
+  gap: 8px;
+}
+
+.workshop-orders-timeline li:not(:last-child)::after {
+  position: absolute;
+  top: 17px;
+  right: 7px;
+  bottom: -1px;
+  width: 1px;
+  background: #343c3e;
+  content: "";
+}
+
+.workshop-orders-timeline li > span {
+  z-index: 1;
+  display: grid;
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #454e50;
+  border-radius: 50%;
+  background: #171c1e;
+  color: #929c9e;
+}
+
+.workshop-orders-timeline li.is-completed > span {
+  border-color: #078e98;
+  background: #078e98;
+  color: #071314;
+}
+
+.workshop-orders-timeline li.is-current > span {
+  border-color: #d1a936;
+}
+
+.workshop-orders-timeline li.is-current > span i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d1a936;
+}
+
+.workshop-orders-timeline li > div {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 7px;
+}
+
+.workshop-orders-timeline strong {
+  color: #d5dddd;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.workshop-orders-timeline small {
+  color: #929c9e;
+  font-size: 10px;
+  text-align: left;
+}
+
+.workshop-orders-detail-link {
+  display: flex;
+  min-height: 29px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #087e88;
+  background: #142527;
+  color: #62bac1 !important;
+  font-size: 10px;
+}
+
+.workshop-orders-empty {
+  display: flex;
+  min-height: 360px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #343c3e;
+  background: #1c2224;
+  text-align: center;
+}
+
+.workshop-orders-empty > span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #343c3e;
+  color: #5bb6bd;
+}
+
+.workshop-orders-empty h2 {
+  margin: 12px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.workshop-orders-empty p {
+  max-width: 400px;
+  margin: 6px 12px 13px;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.workshop-orders-preview {
+  margin: 11px 0 0;
+  color: #788487;
+  font-size: 10px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .workshop-orders-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .workshop-orders-main {
+    width: calc(100% - 24px);
+    padding: 14px 0 76px;
+  }
+
+  .workshop-orders-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .workshop-orders-detail {
+    display: grid;
+  }
+
+  .workshop-orders-page-heading {
+    align-items: flex-start;
+  }
+
+  .workshop-orders-page-heading > a {
+    min-height: 30px;
+    padding: 0 7px;
+    font-size: 10px;
+  }
+
+  .workshop-orders-page-heading h1 {
+    font-size: 16px;
+  }
+
+  .workshop-orders-tabs {
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+}
+
+.workshop-orders-order-lookup {
+  display: grid;
+  width: min(100%, 360px);
+  gap: 7px;
+  margin: 18px auto 0;
+  text-align: right;
+}
+
+.workshop-orders-order-lookup label {
+  color: #a6afb1;
+  font-size: 11px;
+}
+
+.workshop-orders-order-lookup > div {
+  display: flex;
+  gap: 7px;
+}
+
+.workshop-orders-order-lookup input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #343c3e;
+  border-radius: 2px;
+  background: #1b2022;
+  padding: 8px 10px;
+  color: #e7ebeb;
+  font: inherit;
+}
+
+.workshop-orders-order-lookup button {
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  background: #0796a0;
+  padding: 0 12px;
+  color: #071314;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.workshop-orders-order-lookup small {
+  color: #ff9a91;
+  font-size: 10px;
+}

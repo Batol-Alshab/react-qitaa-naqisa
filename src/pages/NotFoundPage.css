@@ -1,0 +1,144 @@
+.not-found-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e8ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.not-found-header {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #30383a;
+  background: #101415;
+  padding: 0 clamp(16px, 3vw, 44px);
+}
+
+.not-found-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e8ebeb !important;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.not-found-brand img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.not-found-home-link {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  border: 1px solid #3a4244;
+  border-radius: 3px;
+  background: #1b2022;
+  padding: 0 12px;
+  color: #d3d9d9 !important;
+  font-size: 10px;
+}
+
+.not-found-main {
+  display: grid;
+  min-height: calc(100vh - 58px);
+  place-items: center;
+  padding: 24px;
+}
+
+.not-found-card {
+  display: flex;
+  width: min(100%, 450px);
+  min-height: 340px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #394143;
+  border-radius: 4px;
+  background: #1c2224;
+  padding: 30px;
+  text-align: center;
+}
+
+.not-found-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #3c4547;
+  border-radius: 4px;
+  background: #101516;
+  color: #57bac2;
+}
+
+.not-found-card h1 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.not-found-card p {
+  max-width: 365px;
+  margin: 0;
+  color: #9aa3a5;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.not-found-actions {
+  display: flex;
+  width: min(100%, 290px);
+  gap: 8px;
+  margin-top: 20px;
+  border-top: 1px solid #30383a;
+  padding-top: 12px;
+}
+
+.not-found-actions a {
+  display: grid;
+  min-height: 36px;
+  flex: 1;
+  place-items: center;
+  border: 1px solid #3a4244;
+  border-radius: 3px;
+  background: #101516;
+  color: #d8dddd !important;
+  font-size: 10px;
+}
+
+.not-found-actions .not-found-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+  font-weight: 600;
+}
+
+.not-found-code {
+  margin-top: 25px;
+  border-bottom: 1px solid #d5aa37;
+  padding: 0 10px 5px;
+  color: #e2bb4d;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+@media (max-width: 500px) {
+  .not-found-main {
+    min-height: calc(100vh - 58px);
+    padding: 16px;
+  }
+
+  .not-found-card {
+    min-height: 300px;
+    padding: 22px 18px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+  }
+}

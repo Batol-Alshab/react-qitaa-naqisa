@@ -1,0 +1,733 @@
+.workshop-account-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.workshop-account-main {
+  width: min(100% - 76px, 1180px);
+  min-height: calc(100vh - 62px);
+  margin: 0 auto;
+  padding: 21px 0 42px;
+}
+
+.workshop-account-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.workshop-account-heading h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.workshop-account-heading p {
+  margin: 5px 0 0;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-account-heading > span {
+  display: inline-flex;
+  min-height: 25px;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #176f70;
+  border-radius: 2px;
+  background: #122323;
+  padding: 0 8px;
+  color: #5dbcb4;
+  font-size: 10px;
+}
+
+.workshop-account-heading > span.is-approved i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.workshop-account-notice {
+  margin: 0 0 10px;
+  border: 1px solid #27705f;
+  border-radius: 2px;
+  background: #15241f;
+  padding: 8px 10px;
+  color: #7ac5aa;
+  font-size: 10px;
+}
+
+.workshop-account-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 12px;
+  direction: ltr;
+}
+
+.workshop-account-primary,
+.workshop-account-secondary {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+  direction: rtl;
+}
+
+.workshop-account-panel {
+  min-width: 0;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 12px;
+}
+
+.workshop-account-panel > header {
+  display: flex;
+  min-height: 25px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 8px;
+}
+
+.workshop-account-panel > header h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.workshop-account-panel > header h2 svg {
+  color: #58b4bc;
+}
+
+.workshop-account-panel > header > span {
+  color: #58b4bc;
+  font-size: 10px;
+}
+
+.workshop-account-panel > header > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  padding: 4px 6px;
+  color: #59b6bd;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-business-card {
+  border-color: #087e88;
+}
+
+.workshop-account-business-card > header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.workshop-account-business-card > header > span {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #087f89;
+  border-radius: 2px;
+  color: #5bb9c0;
+}
+
+.workshop-account-business-card > header > div {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+.workshop-account-business-card h2 {
+  overflow: hidden;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-account-business-card header small {
+  color: #59b6bd;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-account-business-card header b {
+  border: 1px solid #087f89;
+  border-radius: 2px;
+  padding: 4px 6px;
+  color: #59b6bd;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.workshop-account-stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.workshop-account-stat-grid > div {
+  display: grid;
+  gap: 4px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 8px;
+}
+
+.workshop-account-stat-grid strong {
+  color: #5bb9c0;
+  font-family: var(--font-mono), monospace;
+  font-size: 15px;
+}
+
+.workshop-account-stat-grid small {
+  color: #899395;
+  font-size: 10px;
+}
+
+.workshop-account-subscription > header > span {
+  border: 1px solid #176f70;
+  border-radius: 2px;
+  padding: 3px 6px;
+}
+
+.workshop-account-subscription > div {
+  display: grid;
+  gap: 4px;
+  padding: 3px 2px 9px;
+}
+
+.workshop-account-subscription > div span,
+.workshop-account-subscription > p {
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-account-subscription > div strong {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.workshop-account-subscription > div small {
+  color: #59b6bd;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-account-subscription > p {
+  margin: 12px 0;
+}
+
+.workshop-account-subscription > a {
+  display: flex;
+  min-height: 27px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  color: #d3dada !important;
+  font-size: 10px;
+}
+
+.workshop-account-subscription > div + a {
+  color: #59b6bd !important;
+}
+
+.workshop-account-toggle {
+  position: relative;
+  display: flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid #30383a;
+  color: #a7b0b2;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-toggle:last-child {
+  border-bottom: 0;
+}
+
+.workshop-account-toggle input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.workshop-account-toggle i {
+  position: relative;
+  width: 26px;
+  height: 14px;
+  border: 1px solid #50595b;
+  border-radius: 8px;
+  background: #303638;
+  transition: background .15s ease;
+}
+
+.workshop-account-toggle i::after {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a6afb1;
+  content: "";
+  transition: transform .15s ease;
+}
+
+.workshop-account-toggle input:checked + i {
+  border-color: #087e88;
+  background: #087e88;
+}
+
+.workshop-account-toggle input:checked + i::after {
+  transform: translateX(-12px);
+  background: #e1f4f4;
+}
+
+.workshop-account-security > div {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  color: #a7b0b2;
+  font-size: 10px;
+}
+
+.workshop-account-security > div strong {
+  color: #d3dada;
+  font-weight: 400;
+}
+
+.workshop-account-security > button {
+  display: flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  margin-top: 5px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  color: #b7c0c1;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-security > button.is-logout,
+.workshop-account-pending button.is-logout {
+  border-color: #603b33;
+  color: #d87868;
+}
+
+.workshop-account-data {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 0;
+}
+
+.workshop-account-data > div {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 7px;
+}
+
+.workshop-account-data dt {
+  color: #899395;
+  font-size: 10px;
+}
+
+.workshop-account-data dd {
+  overflow: hidden;
+  margin: 0;
+  color: #d1d8d9;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-account-addresses > article {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 7px;
+}
+
+.workshop-account-addresses > article.is-default {
+  border-color: #087e88;
+}
+
+.workshop-account-addresses > article > span {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #30383a;
+  color: #59b6bd;
+}
+
+.workshop-account-addresses > article > div {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 3px;
+}
+
+.workshop-account-addresses > article strong {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.workshop-account-addresses > article small {
+  overflow: hidden;
+  color: #899395;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-account-addresses > article b {
+  border: 1px solid #087e88;
+  border-radius: 2px;
+  padding: 3px 4px;
+  color: #59b6bd;
+  font-size: 10px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.workshop-account-addresses > article > button {
+  border: 0;
+  background: transparent;
+  color: #d87868;
+  cursor: pointer;
+}
+
+.workshop-account-address-form,
+.workshop-account-profile-form,
+.workshop-account-password-form {
+  display: grid;
+  gap: 7px;
+}
+
+.workshop-account-address-form {
+  grid-template-columns: 1fr auto;
+  margin-bottom: 8px;
+}
+
+.workshop-account-address-form label {
+  grid-column: 1 / -1;
+  color: #899395;
+  font-size: 10px;
+}
+
+.workshop-account-address-form input,
+.workshop-account-profile-form input,
+.workshop-account-password-form input {
+  min-width: 0;
+  min-height: 29px;
+  border: 1px solid #353e40;
+  border-radius: 2px;
+  outline: 0;
+  background: #101516;
+  padding: 6px;
+  color: #d7dede;
+  font-family: inherit;
+  font-size: 10px;
+}
+
+.workshop-account-address-form input:focus,
+.workshop-account-profile-form input:focus,
+.workshop-account-password-form input:focus {
+  border-color: #078e98;
+}
+
+.workshop-account-address-form button,
+.workshop-account-profile-form button,
+.workshop-account-password-form button {
+  min-height: 28px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  padding: 0 8px;
+  color: #d3dada;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-address-form button {
+  grid-column: 1 / -1;
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314;
+}
+
+.workshop-account-profile-form {
+  grid-template-columns: 1fr 1fr;
+}
+
+.workshop-account-profile-form label,
+.workshop-account-password-form label {
+  display: grid;
+  gap: 4px;
+  color: #899395;
+  font-size: 10px;
+}
+
+.workshop-account-profile-form > div,
+.workshop-account-password-form > div {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 5px;
+}
+
+.workshop-account-profile-form button.is-primary,
+.workshop-account-password-form button.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314;
+}
+
+.workshop-account-password-form {
+  margin-top: 8px;
+}
+
+.workshop-account-password-form > p {
+  margin: 0;
+  color: #df796a;
+  font-size: 10px;
+}
+
+.workshop-account-profile-form label:last-of-type,
+.workshop-account-profile-form > p,
+.workshop-account-password-form > p {
+  grid-column: 1 / -1;
+}
+
+.workshop-account-profile-form > p.workshop-account-notice,
+.workshop-account-password-form > p.workshop-account-notice {
+  border: 1px solid #27705f;
+  background: #15241f;
+  padding: 7px 8px;
+  color: #7ac5aa;
+}
+
+.workshop-account-profile-form > p.workshop-account-error,
+.workshop-account-password-form > p.workshop-account-error {
+  margin: 0;
+  color: #df796a;
+  font-size: 10px;
+}
+
+.workshop-account-profile-form button:disabled,
+.workshop-account-password-form button:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.workshop-account-heading > span:not(.is-approved) {
+  border-color: #555b5d;
+  background: #22282a;
+  color: #b6bfc1;
+}
+
+.workshop-account-unavailable,
+.workshop-account-logout > p {
+  margin: 0;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.workshop-account-logout > button {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  margin-top: 9px;
+  border: 1px solid #60403c;
+  border-radius: 2px;
+  background: #2a1d1b;
+  padding: 0 9px;
+  color: #e49486;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-address-empty {
+  border: 1px dashed #3a4345;
+  padding: 12px;
+  color: #899395;
+  font-size: 10px;
+  text-align: center;
+}
+
+.workshop-account-dashboard-link {
+  display: inline-flex;
+  margin-top: 12px;
+  color: #59b6bd !important;
+  font-size: 10px;
+}
+
+.workshop-account-pending {
+  display: flex;
+  min-height: min(590px, calc(100vh - 118px));
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 25px;
+  text-align: center;
+}
+
+.workshop-account-pending > span {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  place-items: center;
+  border: 1px solid #92701f;
+  border-radius: 3px;
+  color: #e0b743;
+}
+
+.workshop-account-pending > span.is-rejected {
+  border-color: #853f34;
+  color: #df796a;
+}
+
+.workshop-account-pending h2 {
+  margin: 13px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.workshop-account-pending > p {
+  max-width: 500px;
+  margin: 7px 0 15px;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.workshop-account-pending > div:not(.workshop-account-profile-form) {
+  display: grid;
+  width: min(100%, 290px);
+  gap: 6px;
+}
+
+.workshop-account-pending > div > a,
+.workshop-account-pending > div > button {
+  display: flex;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  color: #d6dddd !important;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-account-pending > div > a.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+}
+
+@media (max-width: 760px) {
+  .workshop-account-main {
+    width: calc(100% - 26px);
+    min-height: calc(100vh - 52px);
+    padding: 14px 0 82px;
+  }
+
+  .workshop-account-heading h1 {
+    font-size: 16px;
+  }
+
+  .workshop-account-heading p {
+    max-width: 260px;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .workshop-account-grid {
+    grid-template-columns: 1fr;
+    direction: rtl;
+  }
+
+  .workshop-account-primary {
+    order: 2;
+  }
+
+  .workshop-account-secondary {
+    order: 1;
+  }
+
+  .workshop-account-data {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .workshop-account-pending {
+    min-height: calc(100vh - 156px);
+    padding: 18px;
+  }
+
+  .workshop-account-pending h2 {
+    font-size: 14px;
+  }
+
+  .workshop-account-profile-form {
+    grid-template-columns: 1fr;
+    text-align: right;
+  }
+
+  .workshop-account-profile-form > div {
+    grid-column: auto;
+  }
+}

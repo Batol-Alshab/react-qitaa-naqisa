@@ -1,0 +1,467 @@
+.workshop-review-page {
+  min-height: 100vh;
+  background: #141819;
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+.workshop-review-main {
+  width: min(100% - 76px, 1180px);
+  margin: 0 auto;
+  padding: 18px 0 42px;
+}
+
+.workshop-review-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 12px;
+  color: #5bb9c0 !important;
+  font-size: 10px;
+}
+
+.workshop-review-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 13px;
+}
+
+.workshop-review-heading h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.workshop-review-heading p {
+  margin: 5px 0 0;
+  color: #929c9e;
+  font-size: 10px;
+}
+
+.workshop-review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 248px;
+  align-items: start;
+  gap: 13px;
+}
+
+.workshop-review-details {
+  display: grid;
+  gap: 11px;
+  min-width: 0;
+}
+
+.workshop-review-panel,
+.workshop-review-summary {
+  min-width: 0;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 12px;
+}
+
+.workshop-review-panel > header,
+.workshop-review-summary > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 9px;
+}
+
+.workshop-review-panel > header h2,
+.workshop-review-summary > header h2 {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.workshop-review-panel > header a,
+.workshop-review-panel > header > span,
+.workshop-review-panel > header button {
+  color: #59b6bd !important;
+  font-size: 9px;
+}
+
+.workshop-review-panel > header button {
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.workshop-review-panel > header button:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+.workshop-review-profile {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  padding-top: 9px;
+}
+
+.workshop-review-profile-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  padding-top: 9px;
+}
+
+.workshop-review-profile-form label {
+  display: grid;
+  gap: 4px;
+  color: #899395;
+  font-size: 9px;
+}
+
+.workshop-review-profile-form input {
+  width: 100%;
+  min-width: 0;
+  min-height: 29px;
+  border: 1px solid #353e40;
+  border-radius: 2px;
+  outline: 0;
+  background: #101516;
+  padding: 6px;
+  color: #d7dede;
+  font-family: inherit;
+  font-size: 10px;
+}
+
+.workshop-review-profile-form input:focus {
+  border-color: #078e98;
+}
+
+.workshop-review-profile-form > button {
+  grid-column: 1 / -1;
+  min-height: 28px;
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  background: #0796a0;
+  color: #071314;
+  font-family: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.workshop-review-profile > div {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 8px;
+}
+
+.workshop-review-profile small {
+  color: #899395;
+  font-size: 9px;
+}
+
+.workshop-review-profile strong {
+  overflow: hidden;
+  color: #cbd2d3;
+  font-size: 10px;
+  font-weight: 400;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-review-item-list {
+  display: grid;
+  gap: 6px;
+  padding-top: 9px;
+}
+
+.workshop-review-item-list > article {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 8px;
+}
+
+.workshop-review-item-thumbnail {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  color: #899395;
+}
+
+.workshop-review-item-list > article > div {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 3px;
+}
+
+.workshop-review-item-code {
+  color: #59b6bd;
+  font-size: 8px;
+  direction: ltr;
+  text-align: right;
+}
+
+.workshop-review-item-list strong {
+  overflow: hidden;
+  color: #d3dada;
+  font-size: 10px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-review-item-list small {
+  overflow: hidden;
+  color: #899395;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-review-item-quantity {
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  padding: 5px;
+  color: #b7c0c1;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.workshop-review-summary > header span {
+  color: #59b6bd;
+  font-size: 9px;
+  direction: ltr;
+}
+
+.workshop-review-summary dl {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.workshop-review-summary dl div {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #30383a;
+  border-radius: 2px;
+  background: #101516;
+  padding: 7px;
+}
+
+.workshop-review-summary dt {
+  color: #a7b0b2;
+  font-size: 9px;
+}
+
+.workshop-review-summary dd {
+  margin: 0;
+  color: #59b6bd;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.workshop-review-price {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  border: 1px solid #80621f;
+  border-radius: 2px;
+  background: #201d16;
+  padding: 9px;
+}
+
+.workshop-review-price span {
+  color: #c7b989;
+  font-size: 9px;
+}
+
+.workshop-review-price strong {
+  color: #e0b743;
+  font-size: 13px;
+}
+
+.workshop-review-price small {
+  color: #9c947c;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.workshop-review-summary > button,
+.workshop-review-summary > a {
+  display: flex;
+  min-height: 29px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 6px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  color: #d6dddd !important;
+  font-family: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.workshop-review-summary > button.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+}
+
+.workshop-review-summary > button:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+}
+
+.workshop-review-summary > a {
+  border-color: transparent;
+  background: transparent;
+  color: #899395 !important;
+}
+
+.workshop-review-empty {
+  display: flex;
+  min-height: 295px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 22px;
+  text-align: center;
+}
+
+.workshop-review-empty > span {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border: 1px solid #3a4345;
+  border-radius: 3px;
+  color: #929c9e;
+}
+
+.workshop-review-empty h2 {
+  margin: 13px 0 0;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.workshop-review-empty p {
+  max-width: 450px;
+  margin: 6px 0 12px;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.workshop-review-empty > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.workshop-review-empty a {
+  display: inline-flex;
+  min-height: 29px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #3a4345;
+  border-radius: 2px;
+  background: #101516;
+  padding: 0 9px;
+  color: #d6dddd !important;
+  font-size: 9px;
+}
+
+.workshop-review-empty a.is-primary {
+  border-color: #078e98;
+  background: #0796a0;
+  color: #071314 !important;
+}
+
+.workshop-review-disclaimer,
+.workshop-review-preview {
+  margin: 9px 0 0;
+  color: #879294;
+  font-size: 9px;
+}
+
+@media (max-width: 760px) {
+  .workshop-review-main {
+    width: calc(100% - 26px);
+    padding: 14px 0 82px;
+  }
+
+  .workshop-review-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .workshop-review-heading h1 {
+    font-size: 15px;
+  }
+
+  .workshop-review-heading p {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .workshop-review-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .workshop-review-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .workshop-review-profile-form {
+    grid-template-columns: 1fr;
+  }
+
+  .workshop-review-profile-form > button {
+    grid-column: auto;
+  }
+
+  .workshop-review-item-list > article {
+    flex-wrap: wrap;
+  }
+
+  .workshop-review-item-list > article > div {
+    min-width: calc(100% - 45px);
+  }
+
+  .workshop-review-item-quantity {
+    margin-right: 40px;
+  }
+
+  .workshop-review-empty {
+    min-height: 260px;
+  }
+}
+.workshop-review-unavailable {
+  margin: 0;
+  color: #929c9e;
+  font-size: 10px;
+  line-height: 1.8;
+}

@@ -1,0 +1,231 @@
+.workshop-products-page {
+  min-height: 100vh;
+  background: #111416;
+  color: #e7e9e9;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+  font-size: 13px;
+}
+
+.workshop-products-page .customer-main {
+  width: min(100% - 48px, 1440px);
+  margin: 0 auto;
+  padding: 18px 0 40px;
+}
+
+.workshop-products-page .customer-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 18px;
+  color: #92989b;
+  font-size: 11px;
+}
+
+.workshop-products-page .customer-breadcrumb > span:first-child {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #009ba7;
+}
+
+.workshop-products-section {
+  margin-top: 22px;
+}
+
+.workshop-products-section .customer-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.workshop-products-section .customer-section-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.workshop-products-section .customer-section-heading h2 svg {
+  color: #55b4bb;
+}
+
+.workshop-products-section .customer-section-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #53b4bb;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.workshop-products-intro {
+  margin: 0 0 12px;
+  color: #92999c;
+  font-size: 10px;
+}
+
+.workshop-products-section .customer-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.workshop-products-section .customer-product-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #2b3033;
+  border-radius: 3px;
+  background: #191d20;
+}
+
+.workshop-products-section .customer-product-art {
+  position: relative;
+  height: 130px;
+  background: #0d1011;
+}
+
+.workshop-products-section .customer-product-art span {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  border: 1px solid #2c3336;
+  padding: 3px 5px;
+  color: #62aeb3;
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+}
+
+.workshop-products-section .customer-product-details {
+  padding: 10px;
+}
+
+.workshop-products-section .customer-product-details > small {
+  display: block;
+  margin: 0 0 6px;
+  color: #8d9598;
+  font-size: 10px;
+}
+
+.workshop-products-section .customer-product-details > strong {
+  display: block;
+  overflow: hidden;
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workshop-products-section .customer-product-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.workshop-products-section .customer-product-details .customer-action {
+  min-height: 25px;
+  border: 1px solid #009ba7;
+  border-radius: 2px;
+  background: #009ba7;
+  padding: 0 10px;
+  color: #071113;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-products-section .customer-product-details > div > span {
+  font-size: 10px;
+}
+
+.workshop-products-section .customer-product-details > div > span small {
+  color: #9ba1a3;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .workshop-products-page {
+    padding-bottom: 67px;
+  }
+
+  .workshop-products-page .customer-main {
+    width: calc(100% - 24px);
+    padding-top: 13px;
+  }
+
+  .workshop-products-page .customer-breadcrumb {
+    margin-bottom: 11px;
+    font-size: 10px;
+  }
+
+  .workshop-products-section {
+    margin-top: 17px;
+  }
+
+  .workshop-products-section .customer-section-heading {
+    margin-bottom: 8px;
+  }
+
+  .workshop-products-section .customer-section-heading h2 {
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .workshop-products-section .customer-section-heading a,
+  .workshop-products-intro {
+    font-size: 10px;
+  }
+
+  .workshop-products-intro {
+    line-height: 1.7;
+  }
+
+  .workshop-products-section .customer-product-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .workshop-products-section .customer-product-card {
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    min-height: 92px;
+  }
+
+  .workshop-products-section .customer-product-art {
+    height: 100%;
+    min-height: 92px;
+  }
+
+  .workshop-products-section .customer-product-art span {
+    top: 7px;
+    right: 7px;
+    font-size: 9px;
+  }
+
+  .workshop-products-section .customer-product-details {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8px;
+  }
+
+  .workshop-products-section .customer-product-details > small {
+    margin-bottom: 3px;
+    font-size: 10px;
+  }
+
+  .workshop-products-section .customer-product-details > strong {
+    margin-bottom: 8px;
+    font-size: 10px;
+  }
+
+  .workshop-products-section .customer-product-details .customer-action {
+    min-height: 23px;
+    font-size: 9px;
+  }
+}

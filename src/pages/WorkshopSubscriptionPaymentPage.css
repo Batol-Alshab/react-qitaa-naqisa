@@ -1,0 +1,660 @@
+.workshop-subscription-page {
+  --workshop-bg: #141819;
+  --workshop-panel: #1c2224;
+  --workshop-border: #343c3e;
+  --workshop-muted: #929c9e;
+  --workshop-cyan: #0796a0;
+  min-height: 100vh;
+  background: var(--workshop-bg);
+  color: #e7ebeb;
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+  font-size: 15px;
+}
+
+.workshop-pay-header {
+  display: grid;
+  min-height: 60px;
+  grid-template-columns: minmax(170px, 1fr) auto minmax(170px, 1fr);
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid #30383a;
+  background: #101415;
+  padding: 0 clamp(16px, 3vw, 42px);
+}
+
+.workshop-pay-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  justify-self: start;
+  color: #e8ebeb !important;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.workshop-pay-brand img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.workshop-pay-header nav {
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  gap: clamp(14px, 2vw, 30px);
+}
+
+.workshop-pay-header nav a {
+  display: inline-flex;
+  height: 100%;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  color: #a4adaf !important;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.workshop-pay-header nav a.is-current {
+  border-color: #0796a0;
+  color: #5db9c0 !important;
+}
+
+.workshop-pay-back {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: 5px;
+  color: #aab4b6 !important;
+  font-size: 10px;
+}
+
+.workshop-subscription-main {
+  width: min(100% - 48px, 1440px);
+  margin: 0 auto;
+  padding: 22px 0 48px;
+}
+
+.workshop-subscription-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.workshop-subscription-heading h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.workshop-subscription-heading p {
+  margin: 4px 0 0;
+  color: var(--workshop-muted);
+  font-size: 12px;
+}
+
+.workshop-subscription-heading > a {
+  display: grid;
+  width: 30px;
+  height: 29px;
+  place-items: center;
+  border: 1px solid var(--workshop-border);
+  border-radius: 2px;
+  color: #cbd1d2 !important;
+}
+
+.workshop-plan-tabs {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #30383a;
+  padding-bottom: 8px;
+}
+
+.workshop-plan-option {
+  min-height: 31px;
+  border: 1px solid #343c3e;
+  border-radius: 2px;
+  background: #101516;
+  padding: 0 12px;
+  color: #adb6b8;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.workshop-plan-option.is-active {
+  border-color: #078e98;
+  background: #142023;
+  color: #60bec4;
+}
+
+.workshop-plan-banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 14px;
+  border: 1px solid #087f89;
+  border-radius: 3px;
+  background: #1c2224;
+  padding: 14px;
+}
+
+.workshop-plan-badge {
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  padding: 5px 7px;
+  color: #66c1c7;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.workshop-plan-banner-copy {
+  min-width: 0;
+}
+
+.workshop-plan-code {
+  color: #5cb9c0;
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+}
+
+.workshop-plan-banner-copy h2 {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.workshop-plan-banner-copy p {
+  margin: 0;
+  color: #929c9e;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.workshop-plan-price {
+  color: #dfb944;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.workshop-checkout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(290px, .7fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.workshop-checkout-main-column,
+.workshop-invoice-column {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workshop-pay-panel,
+.workshop-coupon-panel {
+  min-width: 0;
+  border: 1px solid var(--workshop-border);
+  border-radius: 3px;
+  background: var(--workshop-panel);
+  padding: 13px;
+}
+
+.workshop-pay-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.workshop-pay-panel-heading h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.workshop-pay-panel-heading > span {
+  color: var(--workshop-muted);
+  font-size: 10px;
+}
+
+.workshop-pay-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.workshop-pay-method {
+  display: grid;
+  width: 100%;
+  min-height: 49px;
+  grid-template-columns: 12px minmax(0, 1fr) 25px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #343c3e;
+  border-radius: 2px;
+  background: #101516;
+  padding: 7px 9px;
+  color: #e0e5e5;
+  text-align: right;
+  cursor: pointer;
+}
+
+.workshop-pay-method.is-selected {
+  border-color: #078e98;
+  background: #142023;
+}
+
+.workshop-pay-method.is-disabled {
+  cursor: not-allowed;
+  opacity: .58;
+}
+
+.workshop-pay-radio {
+  display: grid;
+  width: 12px;
+  height: 12px;
+  place-items: center;
+  border: 1px solid #6b7779;
+  border-radius: 50%;
+}
+
+.workshop-pay-method.is-selected .workshop-pay-radio {
+  border-color: #08a0aa;
+}
+
+.workshop-pay-method.is-selected .workshop-pay-radio::after {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #08a0aa;
+  content: "";
+}
+
+.workshop-pay-method-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.workshop-pay-method-copy strong {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.workshop-pay-method-copy small {
+  color: #909a9c;
+  font-size: 10px;
+}
+
+.workshop-pay-method-icon {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border: 1px solid #3c5558;
+  border-radius: 2px;
+  color: #66bec4;
+}
+
+.workshop-transfer-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 82px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 7px;
+  border: 1px solid #087f89;
+  background: #111617;
+  padding: 9px;
+}
+
+.workshop-transfer-details > div:first-child {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.workshop-transfer-details > div:first-child > span,
+.workshop-transfer-details > div:first-child > small {
+  color: #909a9c;
+  font-size: 10px;
+}
+
+.workshop-account-input {
+  width: 100%;
+  min-height: 34px;
+  border: 1px solid #343c3e;
+  border-radius: 3px;
+  background: #0c1112;
+  padding: 7px 8px;
+  color: #5bb9c0;
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  text-align: left;
+}
+
+.workshop-account-input:focus {
+  border-color: #0796a0;
+  outline: 2px solid rgba(7, 150, 160, .18);
+  outline-offset: 1px;
+}
+
+.workshop-upload-button {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #414b4d;
+  border-radius: 2px;
+  padding: 5px 8px;
+  color: #d4dada;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-upload-button input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.workshop-qr {
+  display: grid;
+  width: 72px;
+  height: 72px;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 1px;
+  border: 4px solid white;
+  background: white;
+  padding: 2px;
+}
+
+.workshop-qr span { background: white; }
+.workshop-qr span.is-dark { background: #111617; }
+
+.workshop-coupon-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+}
+
+.workshop-coupon-controls input {
+  min-width: 0;
+  min-height: 31px;
+  border: 1px solid #343c3e;
+  border-radius: 2px;
+  outline: 0;
+  background: #101516;
+  padding: 6px 9px;
+  color: #e2e7e7;
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.workshop-coupon-controls input:focus { border-color: #078e98; }
+
+.workshop-coupon-controls button,
+.workshop-manage-plan {
+  display: inline-flex;
+  min-height: 29px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #424b4d;
+  border-radius: 2px;
+  background: #111617;
+  padding: 0 9px;
+  color: #cbd2d3;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.workshop-coupon-message {
+  margin: 8px 0 0;
+  color: #d8b64e;
+  font-size: 10px;
+}
+
+.workshop-manage-plan { color: #62bac1; }
+
+.workshop-subscription-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.workshop-subscription-details > div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid #343c3e;
+  background: #111617;
+  padding: 8px;
+}
+
+.workshop-subscription-details small {
+  color: #909a9c;
+  font-size: 10px;
+}
+
+.workshop-subscription-details strong {
+  overflow-wrap: anywhere;
+  color: #dce1e1;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.workshop-invoice-panel {
+  position: sticky;
+  top: 12px;
+}
+
+.workshop-invoice-panel .workshop-pay-panel-heading > span {
+  color: #5cb9c0;
+  font-family: var(--font-mono), monospace;
+}
+
+.workshop-invoice-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #323a3c;
+  border-bottom: 1px solid #323a3c;
+  padding: 10px 0;
+}
+
+.workshop-invoice-items > div,
+.workshop-invoice-totals > div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.workshop-invoice-items span {
+  min-width: 0;
+  color: #c2cacc;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.workshop-invoice-items span small {
+  color: #65b8bf;
+}
+
+.workshop-invoice-items strong {
+  flex: 0 0 auto;
+  color: #d5dddd;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.workshop-invoice-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 10px 0;
+}
+
+.workshop-invoice-totals dt,
+.workshop-invoice-totals dd {
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #929c9e;
+  font-size: 11px;
+}
+
+.workshop-invoice-totals dd {
+  color: #54b7bf;
+  text-align: left;
+}
+
+.workshop-invoice-totals .workshop-invoice-total {
+  border-top: 1px solid #323a3c;
+  padding-top: 10px;
+}
+
+.workshop-invoice-total dt {
+  color: #e0e5e5;
+  font-size: 11px;
+}
+
+.workshop-invoice-total dd {
+  color: #e2b83e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.workshop-payment-error {
+  margin: 10px 0 0;
+  border: 1px solid #7e443a;
+  border-radius: 2px;
+  background: #291a18;
+  padding: 8px;
+  color: #e28b7a;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.workshop-confirm-payment {
+  display: flex;
+  width: 100%;
+  min-height: 35px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 5px;
+  border: 1px solid #078e98;
+  border-radius: 2px;
+  background: #0796a0;
+  color: #071314;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.workshop-confirm-payment:hover {
+  border-color: #39c1c8;
+  background: #0daab3;
+  box-shadow: 0 0 16px rgba(7, 150, 160, .16);
+  transform: translateY(-1px);
+}
+
+.workshop-pay-method,
+.workshop-plan-option,
+.workshop-upload-button {
+  transition: border-color .18s ease, background .18s ease, color .18s ease, transform .18s ease;
+}
+
+.workshop-pay-method:hover:not(:disabled),
+.workshop-plan-option:hover,
+.workshop-upload-button:hover {
+  border-color: #078e98;
+  background: #142023;
+  transform: translateY(-1px);
+}
+
+.workshop-payment-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  margin: 8px 0 0;
+  color: #879294;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.workshop-payment-disclaimer svg { flex: 0 0 auto; color: #5cb8bf; }
+
+@media (max-width: 760px) {
+  .workshop-pay-header {
+    min-height: 52px;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 0 14px;
+  }
+
+  .workshop-pay-header nav { display: none; }
+  .workshop-pay-brand { font-size: 14px; }
+  .workshop-pay-back { font-size: 10px; }
+
+  .workshop-subscription-main {
+    width: min(100% - 28px, 520px);
+    padding: 17px 0 42px;
+  }
+
+  .workshop-subscription-heading h1 { font-size: 19px; }
+  .workshop-subscription-heading p { max-width: 270px; font-size: 11px; line-height: 1.7; }
+
+  .workshop-plan-banner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 11px;
+  }
+
+  .workshop-plan-badge { grid-column: 1 / -1; justify-self: start; }
+  .workshop-plan-banner-copy h2 { font-size: 14px; }
+  .workshop-plan-banner-copy p { font-size: 10px; }
+  .workshop-plan-price { font-size: 11px; }
+
+  .workshop-checkout-layout { grid-template-columns: 1fr; gap: 10px; }
+  .workshop-checkout-main-column,
+  .workshop-invoice-column { gap: 10px; }
+  .workshop-pay-panel,
+  .workshop-coupon-panel { padding: 11px; }
+  .workshop-invoice-panel { position: static; }
+  .workshop-subscription-details { grid-template-columns: 1fr; }
+  .workshop-subscription-details > div { flex-direction: row; justify-content: space-between; }
+  .workshop-plan-tabs { gap: 4px; }
+  .workshop-plan-option { flex: 1; padding: 0 5px; font-size: 10px; }
+  .workshop-pay-panel-heading h2 { font-size: 12px; }
+  .workshop-pay-method-copy strong { font-size: 10px; }
+  .workshop-pay-method-copy small { font-size: 10px; }
+  .workshop-transfer-details {
+    grid-template-columns: minmax(0, 1fr) 72px;
+  }
+  .workshop-account-input { font-size: 10px; }
+  .workshop-upload-button { width: 100%; justify-content: center; }
+  .workshop-coupon-controls input,
+  .workshop-coupon-controls button { font-size: 10px; }
+  .workshop-subscription-details small,
+  .workshop-subscription-details strong { font-size: 10px; }
+  .workshop-invoice-items span,
+  .workshop-invoice-items strong,
+  .workshop-invoice-totals dt,
+  .workshop-invoice-totals dd { font-size: 10px; }
+  .workshop-confirm-payment { min-height: 38px; font-size: 10px; }
+}
